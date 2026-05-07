@@ -474,6 +474,6 @@ Proprietary - VoiceOps AI
 
 ## Support
 
-- Email: support@voiceops.com
+- Email: rimaig@gmail.com
 - Documentation: https://docs.voiceops.com
 - Status: https://status.voiceops.com
